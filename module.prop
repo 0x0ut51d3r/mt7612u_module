@@ -1,0 +1,6 @@
+id=mt7612u_firmware
+name=MT7612U Firmware (mt76x2u)
+version=v1.0
+versionCode=1
+author=local
+description=Firmwares mt7662u_rom_patch.bin e mt7662u.bin para o driver mt76x2u.
