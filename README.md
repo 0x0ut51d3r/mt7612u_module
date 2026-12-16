@@ -1,2 +1,2 @@
 # mt7612u-firmware
-a ksu/magisk module to mt7612u
+Just a ksu/magisk module to install mt7612u firmware!
